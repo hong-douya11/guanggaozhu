@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<meta name="format-detection" content="telephone=no,address=no,email=no,date=no">
+<title>智企 · 拓展您的本地业务市场</title>
+<style>
+  /* 本文件是「手机优先」：不加载本段样式时，任何客户端都按手机排版显示（单列、整宽），绝不会散架；
+     仅在宽屏（≥660px）且支持媒体查询的客户端里，才把套餐区并排成三列并放大字号，属于「锦上添花」。 */
+  @media only screen and (min-width:660px){
+    .zqcard{width:100%!important;max-width:680px!important;}
+    .zqh1{font-size:30px!important;}
+    .zqsub{font-size:18px!important;}
+    .zqsubbig{font-size:25px!important;}
+    .zqh2{font-size:25px!important;}
+    .zqp{font-size:15px!important;}
+    .zqplanname{font-size:17px!important;}
+    .zqprice{font-size:26px!important;}
+    .zqsrvtitle{font-size:17px!important;}
+    .zqsrvdesc{font-size:12px!important;height:66px!important;}
+    .zqimg{height:180px!important;}
+    /* 套餐三列并排：三张卡等宽、等高，左右留 2% 间隙 */
+    .plans{font-size:0!important;line-height:0!important;text-align:left!important;}
+    .plancard{display:inline-block!important;width:32%!important;vertical-align:top!important;padding-bottom:0!important;margin:0 2% 0 0!important;}
+    .plancard-last{margin-right:0!important;}
+    .plancard>table{font-size:12px!important;line-height:1.5!important;}
+    .planbodytd{padding:4px 8px 12px 8px!important;}
+    .plansub{height:38px!important;font-size:11.5px!important;}
+    .planfeat{height:132px!important;}
+    .planfeat td{font-size:11.5px!important;}
+    .planbtnwrap{text-align:left!important;}
+    .planbtnwrap>table{margin-left:0!important;margin-right:auto!important;}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;width:100%;background-color:#FFFFFF;">
+
+  <!--
+    使用说明（注释不会被邮件客户端渲染）：
+    1. 按钮跳转链接对照：
+       收尾「立即查看招商方案」 → https://www.linkhousedata.com/join
+       01 了解详情 / 至尊版 → https://www.linkhousedata.com/service-intro?entry=guide
+       02 了解详情 / 数据版 → https://www.linkhousedata.com/service-intro?entry=leads
+       03 了解详情 / 省心版 → https://www.linkhousedata.com/service-intro?entry=mail
+       04 了解详情 → https://www.linkhousedata.com/
+       套餐区底部「0元入驻 · 免费在线展示」→ https://www.linkhousedata.com/
+    2. 套餐价格与权益：至尊版 $1,499（5000 份）/ 数据版 $499 / 省心版 $699。如线上价格调整请同步此处。
+    3. 「手机优先」结构：不依赖任何 CSS 也能正确显示。
+       基础排版（默认）：套餐三张卡上下堆叠、每张整宽；2×2 服务格、左右对比图都用原生表格单元格（td width %）实现，
+       全部尺寸写在标签属性 / 行内 style 上，不依赖 display、position、min-height。
+       head 里只有 1 段 @media (min-width:660px) 媒体查询，作用纯粹是「锦上添花」：
+       在支持媒体查询的宽屏客户端（Mac Mail / iOS Mail / Gmail / QQ 邮箱网页版等）里把套餐并排成三列、字号放大到 680px 版心。
+       如果发送平台（企业邮箱、群发系统）把 <style> 或 class 剥掉，结果只是「电脑端也显示成手机那套单列版」，
+       不会出现三列挤成一团、按钮错行、位置乱跳的情况 —— 这是有意的降级设计。
+    4. 首屏左侧「传统广告」为一张静态组合图（邮件 / 短信 / 电话 三格标注，无动画、无幻灯片），
+       右侧为同比例裁切的会刊图，两张图同为 900×550，任意宽度下左右等高。
+    5. 全页图片均为在线绝对地址：
+       - zhiqi-mail-assets.app.workbuddy.host/...?sharecode=3KC4WYPRUS
+         （ignored-combo 组合图、guide-hero-card 会刊图、adv-guide-hands 会刊翻阅图）
+       sharecode 参数不可去掉。
+    6. 退订链接当前为 "#"，群发前请替换为实际退订地址。
+  -->
+
+  <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;background-color:#FFFFFF;table-layout:fixed;">
+    <tr>
+      <td align="center" bgcolor="#FFFFFF" style="background-color:#FFFFFF;padding:12px 8px 20px 8px;">
+
+        <!-- ================= 邮件主体（600px 居中，自适应缩小） ================= -->
+        <table role="presentation" width="600" border="0" cellpadding="0" cellspacing="0"
+               class="zqcard" style="width:100%;max-width:600px;background-color:#FFFFFF;border:1px solid #EAE8E2;table-layout:fixed;">
+
+          <!-- ===== 顶栏 ===== -->
+          <tr>
+            <td bgcolor="#0A1C1B" style="background-color:#0A1C1B;padding:16px 24px;border-bottom:1px solid #1A302E;">
+              <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                <tr>
+                  <td align="left" valign="middle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.4;font-weight:700;letter-spacing:4px;color:#F5F3EC;white-space:nowrap;">智企</td>
+                  <td align="right" valign="middle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:500;letter-spacing:2px;color:#8AA3A0;white-space:nowrap;">广告主招募</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== 主视觉：标题 + 传统广告 vs 智企 · 会刊（静态组合图） ===== -->
+          <tr>
+            <td bgcolor="#0A1C1B" style="background-color:#0A1C1B;background-image:radial-gradient(circle at 92% -20%, rgba(31,143,132,0.34), rgba(10,28,27,0) 60%);padding:32px 20px 28px 20px;">
+              <div class="zqh1" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:26px;line-height:1.4;font-weight:700;letter-spacing:0.3px;color:#F5F3EC;">您的广告，<br>真的有人在看吗？</div>
+              <div style="width:40px;height:2px;background-color:#1F8F84;font-size:0;line-height:0;margin-top:16px;">&nbsp;</div>
+              <p class="zqsub" style="margin:12px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.6;font-weight:500;letter-spacing:1px;color:#9FE3D8;"><span class="zqsubbig" style="font-size:22px;line-height:1.5;font-weight:700;letter-spacing:0.5px;color:#F5F3EC;">成为我们的广告主</span><br>让更多业主发现您的服务</p>
+
+              <!-- 传统广告 vs 智企 · 会刊 -->
+              <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;margin-top:22px;table-layout:fixed;">
+                <tr>
+                  <!-- 左：传统广告 -->
+                  <td width="47%" valign="top" bgcolor="#122726" style="width:47%;background-color:#122726;border:1px solid #26403D;border-radius:12px;padding:12px 12px 14px 12px;">
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                      <tr>
+                        <td width="64%" align="left" valign="middle" style="width:64%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:13px;line-height:1.4;font-weight:700;color:#F5F3EC;">传统广告</td>
+                        <td width="36%" align="right" valign="middle" style="width:36%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10px;line-height:1.4;font-weight:700;color:#A8B7B4;white-space:nowrap;">被忽略</td>
+                      </tr>
+                    </table>
+                    <img src="https://zhiqi-mail-assets.app.workbuddy.host/ignored-combo.jpg?sharecode=3KC4WYPRUS" width="560" height="342" alt="邮件、短信、电话等传统广告被忽略" style="width:100%;max-width:100%;height:auto;border:0;border-radius:8px;margin-top:10px;">
+                    <div style="padding-top:10px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11.5px;line-height:1.75;color:#B6C5C2;">
+                      <div>邮件发出去，石沉大海。</div>
+                      <div>短信发出去，无人查看。</div>
+                      <div>电话打过去，无人接听。</div>
+                      <div style="color:#6E8A86;">投入白白浪费</div>
+                    </div>
+                  </td>
+                  <!-- 中：VS -->
+                  <td width="6%" align="center" valign="middle" style="width:6%;font-family:Arial,sans-serif;font-size:11px;line-height:1.4;font-weight:700;color:#7FD8CC;white-space:nowrap;">VS</td>
+                  <!-- 右：智企 · 会刊 -->
+                  <td width="47%" valign="top" bgcolor="#10302C" style="width:47%;background-color:#10302C;border:1px solid #1F8F84;border-radius:12px;padding:12px 12px 14px 12px;">
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                      <tr>
+                        <td width="64%" align="left" valign="middle" style="width:64%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:13px;line-height:1.4;font-weight:700;color:#F5F3EC;">智企 · 会刊</td>
+                        <td width="36%" align="right" valign="middle" style="width:36%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10px;line-height:1.4;font-weight:700;color:#7FD8CC;white-space:nowrap;">被找到</td>
+                      </tr>
+                    </table>
+                    <img src="https://zhiqi-mail-assets.app.workbuddy.host/guide-hero-card.jpg?sharecode=3KC4WYPRUS" width="560" height="342" alt="业主翻阅纸质会刊查找本地家庭服务商" style="width:100%;max-width:100%;height:auto;border:0;border-radius:8px;margin-top:10px;">
+                    <div style="padding-top:10px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11.5px;line-height:1.75;color:#D6EBE7;">
+                      <div>会刊直达新业主</div>
+                      <div>需要服务时主动翻查</div>
+                      <div>线上同步展示可联系</div>
+                      <div style="color:#7FD8CC;font-weight:700;">需求来时，先想到您</div>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- 对比图下方结语（单列整行） -->
+              <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;margin-top:18px;table-layout:fixed;">
+                <tr>
+                  <td style="border-left:2px solid #1F8F84;padding:2px 0 2px 12px;">
+                    <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.5;font-weight:700;letter-spacing:0.5px;color:#7FD8CC;">不买点击，买被记住。</div>
+                    <div style="padding-top:6px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:13px;line-height:1.75;color:#9BB1AD;">一次投递，反复被翻看。不做被遗忘的广告，做业主需要时想得起、找得到的服务商。</div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== 服务区标题 ===== -->
+          <tr>
+            <td bgcolor="#FFFFFF" style="background-color:#FFFFFF;padding:30px 20px 0 20px;">
+              <div class="zqh2" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:22px;line-height:1.45;font-weight:700;letter-spacing:0.5px;color:#0F1E1D;">我们能为您的企业提供什么？</div>
+              <p class="zqp" style="margin:8px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:13.5px;line-height:1.7;color:#7C8C8A;">多种营销推广服务，助力本地业务持续增长。</p>
+            </td>
+          </tr>
+
+          <!-- ===== 四项服务：固定 2×2 表格 ===== -->
+          <tr>
+            <td bgcolor="#FFFFFF" style="background-color:#FFFFFF;padding:22px 16px 26px 16px;">
+              <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                <tr>
+                  <!-- 服务一 -->
+                  <td width="50%" valign="top" style="width:50%;padding:0 5px 22px 5px;">
+                    <img src="https://zhiqi-mail-assets.app.workbuddy.host/adv-guide-hands.jpg?sharecode=3KC4WYPRUS" width="560" height="320" alt="业主翻阅纸质家居会刊，手机同步展示线上服务" class="zqimg" style="width:100%;max-width:100%;height:156px;object-fit:cover;border:0;border-radius:10px;">
+                    <div style="font-family:Georgia,'Times New Roman',Times,serif;font-size:12px;line-height:1;letter-spacing:2px;color:#0B857A;padding-top:12px;">01</div>
+                    <div class="zqsrvtitle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:0.3px;color:#12211F;padding-top:6px;">定向会刊投递</div>
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                      <tr><td class="zqsrvdesc" height="58" valign="top" style="height:58px;padding-top:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#6A7B79;">将企业宣传内容通过实体会刊投递至您选择的目标区域家庭。</td></tr>
+                    </table>
+                    <div style="padding-top:8px;">
+                      <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                        <tr><td bgcolor="#12211F" align="center" style="background-color:#12211F;border-radius:100px;padding:8px 16px;"><a href="https://www.linkhousedata.com/service-intro?entry=guide" target="_blank" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><font color="#FFFFFF">了解详情 <span style="font-family:Arial,sans-serif;">&#8594;</span></font></a></td></tr>
+                      </table>
+                    </div>
+                  </td>
+                  <!-- 服务二 -->
+                  <td width="50%" valign="top" style="width:50%;padding:0 5px 22px 5px;">
+                    <img src="https://www.linkhousedata.com/images/cat-window-door.jpg" width="560" height="320" alt="目标区域的新建住宅房源" class="zqimg" style="width:100%;max-width:100%;height:156px;object-fit:cover;border:0;border-radius:10px;">
+                    <div style="font-family:Georgia,'Times New Roman',Times,serif;font-size:12px;line-height:1;letter-spacing:2px;color:#0B857A;padding-top:12px;">02</div>
+                    <div class="zqsrvtitle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:0.3px;color:#12211F;padding-top:6px;">精准房源数据</div>
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                      <tr><td class="zqsrvdesc" height="58" valign="top" style="height:58px;padding-top:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#6A7B79;">获取目标区域房源信息，帮助您识别潜在市场与业务机会。</td></tr>
+                    </table>
+                    <div style="padding-top:8px;">
+                      <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                        <tr><td bgcolor="#12211F" align="center" style="background-color:#12211F;border-radius:100px;padding:8px 16px;"><a href="https://www.linkhousedata.com/service-intro?entry=leads" target="_blank" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><font color="#FFFFFF">了解详情 <span style="font-family:Arial,sans-serif;">&#8594;</span></font></a></td></tr>
+                      </table>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <!-- 服务三 -->
+                  <td width="50%" valign="top" style="width:50%;padding:0 5px 4px 5px;">
+                    <img src="https://www.linkhousedata.com/images/mailbox-delivery.jpg" width="560" height="320" alt="宣传单与物料随会刊一起投进业主信箱" class="zqimg" style="width:100%;max-width:100%;height:156px;object-fit:cover;border:0;border-radius:10px;">
+                    <div style="font-family:Georgia,'Times New Roman',Times,serif;font-size:12px;line-height:1;letter-spacing:2px;color:#0B857A;padding-top:12px;">03</div>
+                    <div class="zqsrvtitle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:0.3px;color:#12211F;padding-top:6px;">物料协助投递</div>
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                      <tr><td class="zqsrvdesc" height="58" valign="top" style="height:58px;padding-top:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#6A7B79;">不用自己安排派发，印刷 + 邮费一站式代办。</td></tr>
+                    </table>
+                    <div style="padding-top:8px;">
+                      <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                        <tr><td bgcolor="#12211F" align="center" style="background-color:#12211F;border-radius:100px;padding:8px 16px;"><a href="https://www.linkhousedata.com/service-intro?entry=mail" target="_blank" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><font color="#FFFFFF">了解详情 <span style="font-family:Arial,sans-serif;">&#8594;</span></font></a></td></tr>
+                      </table>
+                    </div>
+                  </td>
+                  <!-- 服务四 -->
+                  <td width="50%" valign="top" style="width:50%;padding:0 5px 4px 5px;">
+                    <img src="https://www.linkhousedata.com/images/laptop-desk.jpg" width="560" height="320" alt="线上企业展示页示意" class="zqimg" style="width:100%;max-width:100%;height:156px;object-fit:cover;border:0;border-radius:10px;">
+                    <div style="font-family:Georgia,'Times New Roman',Times,serif;font-size:12px;line-height:1;letter-spacing:2px;color:#0B857A;padding-top:12px;">04</div>
+                    <div class="zqsrvtitle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.5;font-weight:700;letter-spacing:0.3px;color:#12211F;padding-top:6px;">线上企业品牌展示</div>
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                      <tr><td class="zqsrvdesc" height="58" valign="top" style="height:58px;padding-top:4px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#6A7B79;">展示企业信息、主营服务及服务覆盖区域，让更多业主了解您的业务。</td></tr>
+                    </table>
+                    <div style="padding-top:8px;">
+                      <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                        <tr><td bgcolor="#12211F" align="center" style="background-color:#12211F;border-radius:100px;padding:8px 16px;"><a href="https://www.linkhousedata.com/" target="_blank" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><font color="#FFFFFF">了解详情 <span style="font-family:Arial,sans-serif;">&#8594;</span></font></a></td></tr>
+                      </table>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== 套餐区（浅绿色满幅，固定 3 列） ===== -->
+          <tr>
+            <td bgcolor="#F1F8F3" align="left" style="background-color:#F1F8F3;padding:28px 12px 26px 12px;">
+              <div class="zqh2" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:22px;line-height:1.45;font-weight:700;letter-spacing:0.5px;color:#0F1E1D;padding:0 4px;">选择适合您的推广方案</div>
+              <p class="zqp" style="margin:8px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:13.5px;line-height:1.7;color:#7C8C8A;padding:0 4px;">根据您的业务目标与推广预算，灵活选择合作套餐。</p>
+
+              <div class="plans" style="width:100%;margin-top:20px;">
+                  <!-- 套餐一：至尊版 -->
+                  <div class="plancard" style="width:100%;padding-bottom:14px;">
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;background-color:#FFFFFF;border:1px solid #0B857A;border-radius:12px;table-layout:fixed;font-size:12px;line-height:1.5;">
+                      <tr>
+                        <td height="30" valign="middle" style="height:30px;padding:4px 6px 0 8px;font-size:0;line-height:0;">
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr>
+                              <td align="left" valign="middle" style="font-size:0;line-height:0;"><span style="font-size:0;line-height:0;"><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#0e8278;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#0ea5a0;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#d9a441;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#c3cdc9;margin:0 2px;"></span></span></td>
+                              <td align="right" valign="middle" style="white-space:nowrap;"><span style="display:inline-block;padding:2px 7px;border-radius:100px;background-color:#0E8278;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:9px;line-height:1.5;font-weight:700;letter-spacing:1px;color:#FFFFFF;white-space:nowrap;"><font color="#FFFFFF">推荐</font></span></td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="planbodytd" style="padding:8px 14px 16px 14px;">
+                          <div class="zqplanname" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.35;font-weight:700;letter-spacing:0.5px;color:#12211F;">至尊版</div>
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr><td class="plansub" valign="top" style="padding-top:3px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10.5px;line-height:1.6;color:#7C8C8A;">维修黄页手册 + 精准房源</td></tr>
+                          </table>
+                          <div class="zqprice" style="padding-top:4px;font-family:Georgia,'Times New Roman',Times,serif;font-size:22px;line-height:1.2;color:#12211F;white-space:nowrap;"><span style="font-size:12px;vertical-align:3px;">$</span>1,499</div>
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10px;line-height:1.5;color:#9AA5A2;padding-top:2px;">（5000 份）</div>
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr>
+                              <td class="planfeat" valign="top" style="padding-top:8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#5C6E6C;">
+                                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">5000 户业主会刊投递</td>
+                                  </tr>
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">区域不限数量精准房源信息</td>
+                                  </tr>
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">免费设计</td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                          <div class="planbtnwrap" style="padding-top:8px;text-align:right;">
+                            <table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin-left:auto;margin-right:0;">
+                              <tr><td bgcolor="#12211F" align="center" style="background-color:#12211F;background-image:linear-gradient(135deg,#101B19 0%,#2E2A1E 48%,#9C7A36 100%);border-radius:100px;padding:8px 22px;"><a href="https://www.linkhousedata.com/service-intro?entry=guide" target="_blank" style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#F6D68E;text-decoration:none;white-space:nowrap;text-shadow:0 1px 1px rgba(0,0,0,0.25);"><font color="#F6D68E">至尊版</font></a></td></tr>
+                            </table>
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <!-- 套餐二：数据版 -->
+                  <div class="plancard" style="width:100%;padding-bottom:14px;">
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;background-color:#FFFFFF;border:1px solid #E6E1D6;border-radius:12px;table-layout:fixed;font-size:12px;line-height:1.5;">
+                      <tr>
+                        <td height="30" valign="middle" style="height:30px;padding:4px 8px 0 10px;font-size:0;line-height:0;">
+                          <span style="font-size:0;line-height:0;"><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#0e8278;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#0ea5a0;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#d9a441;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#c3cdc9;margin:0 2px;"></span></span>&nbsp;
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="planbodytd" style="padding:8px 14px 16px 14px;">
+                          <div class="zqplanname" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.35;font-weight:700;letter-spacing:0.5px;color:#12211F;">数据版</div>
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr><td class="plansub" valign="top" style="padding-top:3px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10.5px;line-height:1.6;color:#7C8C8A;">精准房源信息 5000 条</td></tr>
+                          </table>
+                          <div class="zqprice" style="padding-top:4px;font-family:Georgia,'Times New Roman',Times,serif;font-size:22px;line-height:1.2;color:#12211F;white-space:nowrap;"><span style="font-size:12px;vertical-align:3px;">$</span>499</div>
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10px;line-height:1.5;color:#9AA5A2;padding-top:2px;">&nbsp;</div>
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr>
+                              <td class="planfeat" valign="top" style="padding-top:8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#5C6E6C;">
+                                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">精准房源信息 5000 条</td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                          <div class="planbtnwrap" style="padding-top:8px;text-align:right;">
+                            <table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin-left:auto;margin-right:0;">
+                              <tr><td bgcolor="#0B857A" align="center" style="background-color:#0B857A;background-image:linear-gradient(135deg,#08312C 0%,#14A092 100%);border-radius:100px;padding:8px 22px;"><a href="https://www.linkhousedata.com/service-intro?entry=leads" target="_blank" style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;text-shadow:0 1px 1px rgba(0,0,0,0.25);"><font color="#FFFFFF">数据版</font></a></td></tr>
+                            </table>
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+
+                  <!-- 套餐三：省心版 -->
+                  <div class="plancard plancard-last" style="width:100%;padding-bottom:0;">
+                    <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF" style="width:100%;background-color:#FFFFFF;border:1px solid #E6E1D6;border-radius:12px;table-layout:fixed;font-size:12px;line-height:1.5;">
+                      <tr>
+                        <td height="30" valign="middle" style="height:30px;padding:4px 8px 0 10px;font-size:0;line-height:0;">
+                          <span style="font-size:0;line-height:0;"><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#0e8278;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#0ea5a0;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#d9a441;margin:0 2px;"></span><span style="display:inline-block;width:5px;height:5px;border-radius:50%;background-color:#c3cdc9;margin:0 2px;"></span></span>&nbsp;
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="planbodytd" style="padding:8px 14px 16px 14px;">
+                          <div class="zqplanname" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:15px;line-height:1.35;font-weight:700;letter-spacing:0.5px;color:#12211F;">省心版</div>
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr><td class="plansub" valign="top" style="padding-top:3px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10.5px;line-height:1.6;color:#7C8C8A;">房源信息 + 协助投递</td></tr>
+                          </table>
+                          <div class="zqprice" style="padding-top:4px;font-family:Georgia,'Times New Roman',Times,serif;font-size:22px;line-height:1.2;color:#12211F;white-space:nowrap;"><span style="font-size:12px;vertical-align:3px;">$</span>699</div>
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10px;line-height:1.5;color:#9AA5A2;padding-top:2px;">&nbsp;</div>
+                          <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                            <tr>
+                              <td class="planfeat" valign="top" style="padding-top:8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11px;line-height:1.6;color:#5C6E6C;">
+                                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">精准房源信息 5000 条</td>
+                                  </tr>
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">广告投递 +$1/张（含印刷邮费）</td>
+                                  </tr>
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">投递费从账户余额扣除</td>
+                                  </tr>
+                                  <tr>
+                                    <td width="15" valign="top" style="width:15px;padding:3px 0 0 0;font-size:0;line-height:0;"><img src="https://zhiqi-mail-assets.app.workbuddy.host/check-icon.png?sharecode=3KC4WYPRUS" width="12" height="12" alt="" style="display:block;width:12px;height:12px;border:0;"></td>
+                                    <td valign="top" style="padding:0 0 1px 0;color:#5C6E6C;font-size:11px;line-height:1.6;">免费设计</td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                          <div class="planbtnwrap" style="padding-top:8px;text-align:right;">
+                            <table role="presentation" border="0" cellpadding="0" cellspacing="0" style="margin-left:auto;margin-right:0;">
+                              <tr><td bgcolor="#1F4E57" align="center" style="background-color:#1F4E57;background-image:linear-gradient(135deg,#10222E 0%,#2F7F8C 100%);border-radius:100px;padding:8px 22px;"><a href="https://www.linkhousedata.com/service-intro?entry=mail" target="_blank" style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;text-shadow:0 1px 1px rgba(0,0,0,0.25);"><font color="#FFFFFF">省心版</font></a></td></tr>
+                            </table>
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </div>
+              </div>
+
+              <!-- 底部引流 CTA -->
+              <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="right" style="margin-top:20px;margin-left:auto;">
+                <tr>
+                  <td align="right" valign="middle" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.7;color:#7C8C8A;padding-right:10px;white-space:nowrap;">还没有准备好投放？</td>
+                  <td align="left" valign="middle" style="white-space:nowrap;">
+                    <table role="presentation" border="0" cellpadding="0" cellspacing="0">
+                      <tr><td bgcolor="#F1F8F3" align="center" style="background-color:#F1F8F3;border:1px solid #B7D4CE;border-radius:100px;padding:7px 12px;"><a href="https://www.linkhousedata.com/" target="_blank" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:10.5px;line-height:1.4;font-weight:600;letter-spacing:0.3px;color:#0B857A;text-decoration:none;white-space:nowrap;"><font color="#0B857A">0元入驻 · 免费在线展示 <span style="font-family:Arial,sans-serif;">&#8594;</span></font></a></td></tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- ===== 收尾（深色） ===== -->
+          <tr>
+            <td bgcolor="#0A1C1B" align="center" style="background-color:#0A1C1B;background-image:radial-gradient(circle at 50% -20%, rgba(31,143,132,0.26), rgba(10,28,27,0) 55%);padding:30px 22px 28px 22px;text-align:center;">
+              <div class="zqh2" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:22px;line-height:1.45;font-weight:700;letter-spacing:0.5px;color:#F5F3EC;text-align:center;">开启您的业务增长之旅</div>
+              <p style="margin:8px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:13px;line-height:1.8;color:#9BB1AD;text-align:center;">了解平台服务、推广套餐及入驻方式，找到适合您的市场拓展方案。</p>
+              <div style="padding-top:20px;">
+                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed;">
+                  <tr><td align="center">
+                    <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="center">
+                      <tr><td bgcolor="#0B857A" align="center" style="background-color:#0B857A;border-radius:100px;padding:9px 20px;"><a href="https://www.linkhousedata.com/join" target="_blank" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12.5px;line-height:1.4;font-weight:600;letter-spacing:0.5px;color:#FFFFFF;text-decoration:none;white-space:nowrap;"><font color="#FFFFFF">立即查看招商方案</font></a></td></tr>
+                    </table>
+                  </td></tr>
+                </table>
+              </div>
+              <p style="margin:24px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:16px;line-height:1.6;font-weight:600;letter-spacing:1px;color:#F5F3EC;text-align:center;">期待与您携手合作！</p>
+              <p style="margin:6px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12.5px;line-height:1.7;letter-spacing:0.5px;color:#8CA5A1;text-align:center;">智企 团队</p>
+              <p style="margin:4px 0 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:12px;line-height:1.7;color:#6E8A86;text-align:center;">
+                <a href="https://www.linkhousedata.com" target="_blank" style="color:#7FD8CC;text-decoration:none;">www.linkhousedata.com</a>
+                <span style="color:#26433F;">&nbsp;·&nbsp;</span>直接回复本邮件
+              </p>
+            </td>
+          </tr>
+
+          <!-- ===== 邮件页脚 ===== -->
+          <tr>
+            <td align="center" bgcolor="#FBFAF7" style="background-color:#FBFAF7;border-top:1px solid #EDEAE0;padding:14px 20px 16px 20px;">
+              <p style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Microsoft YaHei',sans-serif;font-size:11.5px;line-height:1.85;color:#9AA5A2;">
+                您收到此邮件是因为我们认为智企的服务可能与您的企业相关。如不希望继续收到此类邮件，请
+                <a href="#" target="_blank" style="color:#9AA5A2;text-decoration:underline;">点击退订</a>。
+              </p>
+            </td>
+          </tr>
+
+        </table>
+        <!-- ================= /邮件主体 ================= -->
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
